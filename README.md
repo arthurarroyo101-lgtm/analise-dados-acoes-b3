@@ -2,6 +2,8 @@
 
 Diagnóstico estatístico inicial de retornos diários de quatro ativos negociados na B3, feito em Python como atividade acadêmica (AED). O projeto aplica análise exploratória, dispersão e correlação para avaliar se os dados estão adequados para alimentar um modelo de IA.
 
+![Resumo dos graficos da analise](grafico_resumo.png)
+
 **Ativos analisados:** PETR4, VALE3, ITUB4 e BOVA11 (ETF do Ibovespa).
 **Período:** 04/12/2025 a 04/12/2026 (248 pregões, 247 retornos diários).
 **Fonte dos dados:** preços de fechamento ajustados obtidos pelo Yahoo Finance e salvos em `dados_acoes_b3.csv`.
@@ -46,6 +48,7 @@ O script lê `dados_acoes_b3.csv` (que deve estar na mesma pasta), imprime as es
 ├── analise_qualidade_dados_b3.py     # código-fonte comentado
 ├── dados_acoes_b3.csv                # dataset (preços de fechamento ajustados)
 ├── relatorio_qualidade_dados_b3.pdf  # relatório de diagnóstico
+├── grafico_resumo.png                # imagem de apresentação (README)
 ├── requirements.txt                  # dependências
 └── README.md
 ```
